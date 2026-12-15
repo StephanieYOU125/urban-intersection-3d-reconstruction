@@ -55,3 +55,27 @@ These experimental thresholds illustrate the trade-off between point cloud reten
 ## 7. Project Status
 
 Sparse reconstruction and preliminary quality assessment completed. Reproducibility documentation and further geometric validation are in progress.
+
+## Reconstruction Results
+<img width="750" height="595" alt="截圖 2026-12-15 下午2 53 07" src="https://github.com/user-attachments/assets/dfc728df-c4e2-493b-a4eb-98ce14e611a7" />
+<img width="753" height="597" alt="截圖 2026-12-15 下午2 54 45" src="https://github.com/user-attachments/assets/ef6cf1da-76ad-4b7a-9330-32dd9beaca63" />
+<img width="753" height="598" alt="截圖 2026-12-15 下午2 55 27" src="https://github.com/user-attachments/assets/69a579e3-ecbc-479e-b50a-1e0db39962f8" />
+
+
+Sparse 3D reconstruction of the intersection in Taipei.
+
+
+Current Status
+Last updated: December 15, 2026
+
+* [x]	Video frame extraction
+* [x]	Sparse 3D reconstruction using COLMAP
+* [x]	Recovery of camera parameters and sparse point cloud
+* [x]	Dense reconstruction workspace preparation
+* [ ]	Depth map estimation
+* [ ]	Dense point cloud fusion
+* [ ]	3D visibility and occlusion analysis
+
+The existing reconstruction data and intermediate results are preserved on an external hard drive. This project will serve as a foundation for future research on urban 3D reconstruction and pedestrian safety.
+
+
