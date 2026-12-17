@@ -57,9 +57,10 @@ These experimental thresholds illustrate the trade-off between point cloud reten
 Sparse reconstruction and preliminary quality assessment completed. Reproducibility documentation and further geometric validation are in progress.
 
 ## Reconstruction Results
-<img width="750" height="595" alt="截圖 2026-12-15 下午2 53 07" src="https://github.com/user-attachments/assets/dfc728df-c4e2-493b-a4eb-98ce14e611a7" />
-<img width="753" height="597" alt="截圖 2026-12-15 下午2 54 45" src="https://github.com/user-attachments/assets/ef6cf1da-76ad-4b7a-9330-32dd9beaca63" />
-<img width="753" height="598" alt="截圖 2026-12-15 下午2 55 27" src="https://github.com/user-attachments/assets/69a579e3-ecbc-479e-b50a-1e0db39962f8" />
+<img width="900" height="630" alt="04_pointcloud_rotation" src="https://github.com/user-attachments/assets/f1f55b4b-06b9-4433-9c60-8ab1502f18db" />
+<img width="1800" height="975" alt="03_reconstruction_quality" src="https://github.com/user-attachments/assets/8fb9fa95-f639-454e-a090-fca5ab29070b" />
+<img width="1650" height="1080" alt="02_camera_coverage" src="https://github.com/user-attachments/assets/9c24e6d4-6e87-4cec-87bc-34d7b96141fe" />
+<img width="1650" height="1080" alt="01_sparse_reconstruction" src="https://github.com/user-attachments/assets/653924b6-57c6-43cb-86e8-c496ff38321d" />
 
 
 Sparse 3D reconstruction of the intersection in Taipei.
